@@ -1,1 +1,1 @@
-Welcome to the pydna wiki!
+Welcome to the pydna wiki! [[other page|Other_page]]
